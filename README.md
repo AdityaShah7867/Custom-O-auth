@@ -31,4 +31,3 @@ Files of interest
 - `src/index.js` — app entry and server
 - `src/routes/exampleRoute.js` — route definitions
 - `src/controllers/exampleController.js` — controller functions
-
